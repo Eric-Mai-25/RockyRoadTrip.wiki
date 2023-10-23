@@ -109,3 +109,55 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
 - **comment**: String representing the review comment.
 - **author**: ObjectId that points to the User document of the review's author.
 - **itinerary**: ObjectId that points to the Itinerary document being reviewed.
+
+## Sample Data for Rocky Road Trip MongoDB Collections
+
+### User Document Example
+
+```json
+{
+  "_id": "61616a111dcb184a0f192191",
+  "username": "john_doe",
+  "email": "john@example.com",
+  "password": "hashed_password_here",
+  "itineraries": ["61727b111dcb184a0f194567", "61828c111dcb184a0f195678"]
+}
+```
+### Itinerary Document Example:
+
+```json
+{
+  "_id": "61727b111dcb184a0f194567",
+  "name": "West Coast Adventure",
+  "startCity": "San Francisco",
+  "endCity": "Los Angeles",
+  "middleCities": [
+    {
+      "city": "Monterey",
+      "activity": "Aquarium Visit",
+      "hotel": "Some Hotel",
+      "food": "Seafood Restaurant"
+    },
+    {
+      "city": "Santa Barbara",
+      "activity": "Beach Day",
+      "hotel": "Beachside Inn",
+      "food": "Mexican Restaurant"
+    }
+  ],
+  "author": "61616a111dcb184a0f192191",
+  "reviews": ["61929d111dcb184a0f196789"]
+}
+```
+
+### Review Document example:
+
+```json
+{
+  "_id": "61929d111dcb184a0f196789",
+  "rating": 4,
+  "comment": "Great itinerary, but would add more activities in Monterey.",
+  "author": "61616a111dcb184a0f192192",
+  "itinerary": "61727b111dcb184a0f194567"
+}
+``` 
