@@ -14,7 +14,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
 
 ### Structure
 
-\```json
+```json
 {
   "_id": "ObjectId",
   "username": "String",
@@ -27,7 +27,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
     }
   ]
 }
-\```
+```
 
 ### Fields
 
@@ -43,7 +43,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
 
 ### Structure
 
-\```json
+```json
 {
   "_id": "ObjectId",
   "name": "String",
@@ -68,7 +68,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
     }
   ]
 }
-\```
+```
 
 ### Fields
 
@@ -86,7 +86,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
 
 ### Structure
 
-\```json
+```json
 {
   "_id": "ObjectId",
   "rating": "Number",
@@ -100,7 +100,7 @@ Welcome to the MongoDB Schema Documentation for Rocky Road Trip! This document o
     "ref": "Itinerary"
   }
 }
-\```
+```
 
 ### Fields
 
