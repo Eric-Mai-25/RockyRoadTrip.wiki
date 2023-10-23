@@ -54,7 +54,7 @@
     "reviewForm": []
   }
 }
-
+```
 * Entities: This slice is responsible for holding the actual data of our application.
 
 * Users: Contains user data and a list of itineraries created by the user.
