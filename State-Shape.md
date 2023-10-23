@@ -1,7 +1,5 @@
 ## Redux State Shape for Rocky Road Trip
 
-Designing an efficient Redux state shape is crucial for the seamless functionality and maintainability of the application. Below is a snapshot of what the Redux store might look like for Rocky Road Trip.
-
 ```json
 {
   "entities": {
@@ -56,3 +54,15 @@ Designing an efficient Redux state shape is crucial for the seamless functionali
     "reviewForm": []
   }
 }
+
+* Entities: This slice is responsible for holding the actual data of our application.
+
+* Users: Contains user data and a list of itineraries created by the user.
+Itineraries: Holds the data for each road trip itinerary.
+Reviews: Houses reviews made on itineraries.
+UI: This slice manages the UI state of the application.
+
+* currentUserId: The ID of the user currently logged in.
+loading: Boolean that manages the loading state.
+routePreview: Holds the data for the itinerary that is being created.
+Errors: Manages the error messages for different features in our application.
