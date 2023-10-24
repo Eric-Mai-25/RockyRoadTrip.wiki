@@ -2,51 +2,49 @@
 
 ```json
 {
-  "entities": {
-    "users": {
-      "1": {
-        "id": 1,
-        "username": "JohnDoe",
-        "email": "john.doe@example.com",
-        "itineraries": [1]
-      }
-    },
-    "itineraries": {
-      "1": {
-        "id": 1,
-        "name": "Summer Trip",
-        "startCity": "New York",
-        "endCity": "San Francisco",
-        "middleCities": [
-          {
-            "city": "Chicago",
-            "activity": "Boat Ride",
-            "hotel": "Hyatt",
-            "food": "Pizza"
-          }
-        ],
-        "author": 1,
-        "reviews": [1]
-      }
-    },
-    "reviews": {
-      "1": {
-        "id": 1,
-        "rating": 5,
-        "comment": "Fantastic!",
-        "author": 1,
-        "itinerary": 1
-      }
+  "users": {
+    "1": {
+      "id": 1,
+      "username": "JohnDoe",
+      "email": "john.doe@example.com",
+      "itineraries": [1]
+    }
+  },
+  "itineraries": {
+    "1": {
+      "id": 1,
+      "name": "Summer Trip",
+      "startCity": "New York",
+      "endCity": "San Francisco",
+      "middleCities": [
+        {
+          "city": "Chicago",
+          "activity": "Boat Ride",
+          "hotel": "Hyatt",
+          "food": "Pizza"
+        }
+      ],
+      "author": 1,
+      "reviews": [1]
+    }
+  },
+  "reviews": {
+    "1": {
+      "id": 1,
+      "rating": 5,
+      "comment": "Fantastic!",
+      "author": 1,
+      "itinerary": 1
     }
   },
   "ui": {
     "currentUserId": 1,
-    "loading": false,
-    "routePreview": {
-      "startCity": "New York",
-      "endCity": "San Francisco",
-      "middleCities": ["Chicago"]
-    }
+    "loading": false
+  },
+  "routePreview": {
+    "startCity": "New York",
+    "endCity": "San Francisco",
+    "middleCities": ["Chicago"]
   },
   "errors": {
     "login": [],
