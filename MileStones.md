@@ -17,7 +17,7 @@
 
 ### Tuesday
 #### Backend
-- Implement and test CRUD operations for `User` and `Itinerary` models.
+- Implement Cities table and implement/test CRUD operations for `User` and `Itinerary` models.
 - Create endpoints for adding and retrieving cities to an itinerary.
 
 #### Frontend
